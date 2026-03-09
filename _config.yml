@@ -1,0 +1,27 @@
+title: AVP Blog
+author:
+  name: VectorArc
+url: https://blog.avprotocol.ai
+logo: /assets/logos/avp-logo.png
+
+description: >
+  Agent Vector Protocol — latent communication between LLM agents.
+
+remote_theme: jekyll/minima@5ce4006d175e6e5278bb63a0aad1a85e3bf2370b
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-gfm-admonitions
+  - jekyll-redirect-from
+
+minima:
+  skin: auto
+
+  social_links:
+    - title: AVP on GitHub
+      icon: github
+      url: "https://github.com/VectorArc/avp-python"
+
+header_pages:
+  - index.md
